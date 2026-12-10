@@ -1,0 +1,210 @@
+{
+  "week": {
+    "start": "2026-11-30",
+    "end": "2026-12-06"
+  },
+  "collectedAt": "2026-12-10T03:50:27.135Z",
+  "sources": {
+    "searchConsole": {
+      "ok": true,
+      "property": "sc-domain:contentwrittenbyai.com"
+    },
+    "ga4": {
+      "ok": true
+    },
+    "semrush": {
+      "ok": true,
+      "database": "us"
+    },
+    "serverLogs": {
+      "ok": true,
+      "files": 10
+    }
+  },
+  "site": {
+    "clicks": 0,
+    "impressions": 56,
+    "ctr": 0,
+    "position": 81.625,
+    "views": 0,
+    "sessions": 0,
+    "keywords": 1,
+    "top10": 0
+  },
+  "daily": [
+    {
+      "date": "2026-11-30",
+      "clicks": 0,
+      "impressions": 7
+    },
+    {
+      "date": "2026-12-01",
+      "clicks": 0,
+      "impressions": 7
+    },
+    {
+      "date": "2026-12-02",
+      "clicks": 0,
+      "impressions": 9
+    },
+    {
+      "date": "2026-12-03",
+      "clicks": 0,
+      "impressions": 6
+    },
+    {
+      "date": "2026-12-04",
+      "clicks": 0,
+      "impressions": 13
+    },
+    {
+      "date": "2026-12-05",
+      "clicks": 0,
+      "impressions": 6
+    },
+    {
+      "date": "2026-12-06",
+      "clicks": 0,
+      "impressions": 8
+    }
+  ],
+  "crawlers": {
+    "llmsTxt": {
+      "requests": 2,
+      "byStatus": {
+        "200": 2
+      },
+      "agents": {
+        "Browser": 1,
+        "dulenobot": 1
+      }
+    },
+    "bots": {
+      "bingbot": {
+        "llmsTxt": 0,
+        "robotsTxt": 3,
+        "sitemap": 0,
+        "other": 3,
+        "verification": "ip-list",
+        "verified": 6,
+        "failed": 0,
+        "unknown": 0
+      },
+      "Googlebot": {
+        "llmsTxt": 0,
+        "robotsTxt": 9,
+        "sitemap": 0,
+        "other": 10,
+        "verification": "ip-list",
+        "verified": 19,
+        "failed": 0,
+        "unknown": 0
+      },
+      "GPTBot": {
+        "llmsTxt": 0,
+        "robotsTxt": 0,
+        "sitemap": 4,
+        "other": 0,
+        "verification": "ip-list",
+        "verified": 4,
+        "failed": 0,
+        "unknown": 0
+      },
+      "OAI-SearchBot": {
+        "llmsTxt": 0,
+        "robotsTxt": 18,
+        "sitemap": 0,
+        "other": 0,
+        "verification": "ip-list",
+        "verified": 18,
+        "failed": 0,
+        "unknown": 0
+      }
+    },
+    "otherBots": {
+      "AhrefsBot": {
+        "llmsTxt": 0,
+        "robotsTxt": 5,
+        "sitemap": 2,
+        "other": 10
+      },
+      "ArnorBot": {
+        "llmsTxt": 0,
+        "robotsTxt": 1,
+        "sitemap": 0,
+        "other": 4
+      },
+      "dulenobot": {
+        "llmsTxt": 1,
+        "robotsTxt": 1,
+        "sitemap": 0,
+        "other": 5
+      }
+    },
+    "visitors": {
+      "requests": 69,
+      "pageViews": 33,
+      "llmsTxt": 1
+    }
+  },
+  "pages": [
+    {
+      "path": "/",
+      "search": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 77,
+        "topQuery": {
+          "query": "written by administrator",
+          "clicks": 0,
+          "impressions": 1,
+          "position": 77
+        }
+      }
+    },
+    {
+      "path": "/about/",
+      "search": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      }
+    },
+    {
+      "path": "/about/ken-schaefer/",
+      "search": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 29
+      }
+    },
+    {
+      "path": "/research/does-google-penalize-ai-content/",
+      "search": {
+        "clicks": 0,
+        "impressions": 53,
+        "ctr": 0,
+        "position": 84.18867924528301,
+        "topQuery": {
+          "query": "google ai content penalty",
+          "clicks": 0,
+          "impressions": 13,
+          "position": 85.15384615384616
+        }
+      },
+      "rankings": {
+        "keywords": 1,
+        "top10": 0,
+        "best": {
+          "keyword": "does google penalize ai content",
+          "position": 82,
+          "volume": 140
+        },
+        "serpFeatures": []
+      }
+    }
+  ]
+}
