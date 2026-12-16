@@ -1,0 +1,213 @@
+{
+  "week": {
+    "start": "2026-12-07",
+    "end": "2026-12-13"
+  },
+  "collectedAt": "2026-12-16T21:28:36.819Z",
+  "sources": {
+    "searchConsole": {
+      "ok": true,
+      "property": "sc-domain:contentwrittenbyai.com"
+    },
+    "ga4": {
+      "ok": true
+    },
+    "semrush": {
+      "ok": true,
+      "database": "us"
+    },
+    "serverLogs": {
+      "ok": true,
+      "files": 10
+    }
+  },
+  "site": {
+    "clicks": 0,
+    "impressions": 47,
+    "ctr": 0,
+    "position": 78.7872340425532,
+    "views": 0,
+    "sessions": 0,
+    "keywords": 2,
+    "top10": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-07",
+      "clicks": 0,
+      "impressions": 7
+    },
+    {
+      "date": "2026-12-08",
+      "clicks": 0,
+      "impressions": 10
+    },
+    {
+      "date": "2026-12-09",
+      "clicks": 0,
+      "impressions": 4
+    },
+    {
+      "date": "2026-12-10",
+      "clicks": 0,
+      "impressions": 10
+    },
+    {
+      "date": "2026-12-11",
+      "clicks": 0,
+      "impressions": 3
+    },
+    {
+      "date": "2026-12-12",
+      "clicks": 0,
+      "impressions": 7
+    },
+    {
+      "date": "2026-12-13",
+      "clicks": 0,
+      "impressions": 6
+    }
+  ],
+  "crawlers": {
+    "llmsTxt": {
+      "requests": 3,
+      "byStatus": {
+        "200": 3
+      },
+      "agents": {
+        "AhrefsBot": 1,
+        "Browser": 2
+      }
+    },
+    "bots": {
+      "bingbot": {
+        "llmsTxt": 0,
+        "robotsTxt": 4,
+        "sitemap": 0,
+        "other": 7,
+        "verification": "ip-list",
+        "verified": 11,
+        "failed": 0,
+        "unknown": 0
+      },
+      "Googlebot": {
+        "llmsTxt": 0,
+        "robotsTxt": 19,
+        "sitemap": 2,
+        "other": 4,
+        "verification": "ip-list",
+        "verified": 25,
+        "failed": 0,
+        "unknown": 0
+      },
+      "GPTBot": {
+        "llmsTxt": 0,
+        "robotsTxt": 0,
+        "sitemap": 7,
+        "other": 6,
+        "verification": "ip-list",
+        "verified": 13,
+        "failed": 0,
+        "unknown": 0
+      },
+      "OAI-SearchBot": {
+        "llmsTxt": 0,
+        "robotsTxt": 20,
+        "sitemap": 0,
+        "other": 0,
+        "verification": "ip-list",
+        "verified": 20,
+        "failed": 0,
+        "unknown": 0
+      }
+    },
+    "otherBots": {
+      "AhrefsBot": {
+        "llmsTxt": 1,
+        "robotsTxt": 7,
+        "sitemap": 4,
+        "other": 8
+      },
+      "curl": {
+        "llmsTxt": 0,
+        "robotsTxt": 0,
+        "sitemap": 0,
+        "other": 2
+      },
+      "python-requests": {
+        "llmsTxt": 0,
+        "robotsTxt": 0,
+        "sitemap": 0,
+        "other": 3
+      }
+    },
+    "visitors": {
+      "requests": 183,
+      "pageViews": 95,
+      "llmsTxt": 2
+    }
+  },
+  "pages": [
+    {
+      "path": "/about/ken-schaefer/",
+      "search": {
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 37.333333333333336,
+        "topQuery": {
+          "query": "ken schaefer",
+          "clicks": 0,
+          "impressions": 2,
+          "position": 33
+        }
+      },
+      "rankings": {
+        "keywords": 1,
+        "top10": 0,
+        "best": {
+          "keyword": "ken schaefer",
+          "position": 30,
+          "volume": 70
+        },
+        "serpFeatures": [
+          "13"
+        ]
+      }
+    },
+    {
+      "path": "/lab/",
+      "search": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 71
+      }
+    },
+    {
+      "path": "/research/does-google-penalize-ai-content/",
+      "search": {
+        "clicks": 0,
+        "impressions": 43,
+        "ctr": 0,
+        "position": 81.86046511627907,
+        "topQuery": {
+          "query": "does google penalise ai content",
+          "clicks": 0,
+          "impressions": 12,
+          "position": 89
+        }
+      },
+      "rankings": {
+        "keywords": 1,
+        "top10": 0,
+        "best": {
+          "keyword": "does google penalize ai content",
+          "position": 82,
+          "volume": 140
+        },
+        "serpFeatures": []
+      }
+    }
+  ]
+}
